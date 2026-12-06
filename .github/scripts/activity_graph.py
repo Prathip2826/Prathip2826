@@ -81,35 +81,35 @@ def render(days, user):
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="{user} contributions in the last {n} days: {total}">
   <defs>
     <linearGradient id="ar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#38bdf8" stop-opacity=".45"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></linearGradient>
-    <linearGradient id="ln" x1="0" x2="1"><stop offset="0" stop-color="#7dd3fc"/><stop offset=".5" stop-color="#ffffff"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
+    <linearGradient id="ln" x1="0" x2="1"><stop offset="0" stop-color="#0284c7"/><stop offset=".6" stop-color="#38bdf8"/><stop offset="1" stop-color="#e11d48"/></linearGradient>
     <linearGradient id="brd" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="{W}" y2="{H}">
       <stop offset="0" stop-color="#38bdf8"/><stop offset=".5" stop-color="#e0f2fe"/><stop offset="1" stop-color="#0ea5e9"/>
       <animateTransform attributeName="gradientTransform" type="rotate" values="0 {W/2} {H/2};360 {W/2} {H/2}" dur="8s" repeatCount="indefinite"/>
     </linearGradient>
-    <linearGradient id="sweep" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#7dd3fc" stop-opacity=".25"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="sweep" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#e0f2fe" stop-opacity=".8"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
     <filter id="glow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
     <clipPath id="plot"><rect x="{L}" y="{T-10}" width="{pw}" height="{ph+10}"/></clipPath>
     <clipPath id="reveal"><rect x="{L-10}" y="0" width="0" height="{H}"><animate attributeName="width" from="0" to="{pw+20}" dur="2.2s" begin="0.3s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1"/></rect></clipPath>
     <path id="curve" d="{line}"/>
   </defs>
   <style>
-    .grid {{ stroke: #0b3a66; stroke-width: 1.5; stroke-dasharray: 4 6; }}
+    .grid {{ stroke: #e0f2fe; stroke-width: 1.5; stroke-dasharray: 4 6; }}
     .ax {{ font: 600 12px {FONT}; fill: #7dd3fc; }}
-    .h {{ font: 800 13px {FONT}; letter-spacing: 4px; fill: #7dd3fc; }}
-    .sub {{ font: 600 13px {FONT}; fill: #e0f2fe; }}
-    .sbox {{ fill: #062a52; stroke: #0369a1; }}
-    .sv {{ font: 800 17px {FONT}; fill: #ffffff; }}
+    .h {{ font: 800 13px {FONT}; letter-spacing: 4px; fill: #0ea5e9; }}
+    .sub {{ font: 600 13px {FONT}; fill: #38bdf8; }}
+    .sbox {{ fill: #f0f9ff; stroke: #bae6fd; }}
+    .sv {{ font: 800 17px {FONT}; fill: #0369a1; }}
     .sl {{ font: 800 8px {FONT}; letter-spacing: 1.5px; fill: #38bdf8; }}
     .line {{ fill: none; stroke: url(#ln); stroke-width: 4; stroke-linecap: round; stroke-dasharray: 3000; stroke-dashoffset: 3000; animation: draw 2.4s .3s cubic-bezier(.2,.8,.2,1) forwards; }}
     @keyframes draw {{ to {{ stroke-dashoffset: 0 }} }}
-    .pt {{ fill: #03142e; stroke: #7dd3fc; stroke-width: 2.5; opacity: 0; transform-box: fill-box; transform-origin: center; animation: pop .45s cubic-bezier(.3,1.6,.5,1) forwards; }}
+    .pt {{ fill: #fff; stroke: #0284c7; stroke-width: 2.5; opacity: 0; transform-box: fill-box; transform-origin: center; animation: pop .45s cubic-bezier(.3,1.6,.5,1) forwards; }}
     @keyframes pop {{ from {{ opacity: 0; transform: scale(0) }} to {{ opacity: 1; transform: scale(1) }} }}
-    .hot {{ fill: #ffffff; stroke: #7dd3fc; animation: pop .45s cubic-bezier(.3,1.6,.5,1) forwards, beat 1.4s 2.5s ease-in-out infinite; }}
+    .hot {{ fill: #e11d48; stroke: #fff; animation: pop .45s cubic-bezier(.3,1.6,.5,1) forwards, beat 1.4s 2.5s ease-in-out infinite; }}
     @keyframes beat {{ 0%,100% {{ transform: scale(1) }} 50% {{ transform: scale(1.4) }} }}
     .sw {{ animation: sw 4.5s 2.6s ease-in-out infinite; transform: translateX(-200px); }}
     @keyframes sw {{ 0% {{ transform: translateX(-200px) }} 70%,100% {{ transform: translateX({W+100}px) }} }}
   </style>
-  <rect x="3" y="3" width="{W-6}" height="{H-6}" rx="20" fill="#03142e"/>
+  <rect x="3" y="3" width="{W-6}" height="{H-6}" rx="20" fill="#ffffff"/>
   <rect x="3" y="3" width="{W-6}" height="{H-6}" rx="20" fill="none" stroke="url(#brd)" stroke-width="3"/>
   <text x="34" y="48" class="h">TELEMETRY // CONTRIBUTIONS</text>
   <text x="34" y="70" class="sub">Last {n} days · @{user}</text>
@@ -122,7 +122,7 @@ def render(days, user):
   </g>
   <use href="#curve" class="line" filter="url(#glow)"/>
   {"".join(dots)}
-  <circle r="7" fill="#fff" stroke="#38bdf8" stroke-width="3" filter="url(#glow)" opacity="0">
+  <circle r="7" fill="#fff" stroke="#e11d48" stroke-width="3" filter="url(#glow)" opacity="0">
     <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.08;.92;1" dur="5s" begin="2.8s" repeatCount="indefinite"/>
     <animateMotion dur="5s" begin="2.8s" repeatCount="indefinite"><mpath href="#curve"/></animateMotion>
   </circle>

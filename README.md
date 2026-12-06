@@ -2,10 +2,10 @@
 
 <img src="./assets/header.svg" width="100%" alt="Prathip M — DevOps Engineer in the making"/>
 
-<img src="https://komarev.com/ghpvc/?username=Prathip2826&label=VISITORS&color=0369a1&style=flat-square&labelColor=03142e" alt="visitors"/>
-<img src="https://img.shields.io/github/followers/Prathip2826?label=FOLLOWERS&style=flat-square&color=0369a1&labelColor=03142e&logo=github" alt="followers"/>
-<img src="https://img.shields.io/github/stars/Prathip2826?label=STARS&style=flat-square&color=0369a1&labelColor=03142e&logo=github" alt="stars"/>
-<img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20INTERNSHIPS-7dd3fc?style=flat-square&labelColor=03142e" alt="status"/>
+<img src="https://komarev.com/ghpvc/?username=Prathip2826&label=VISITORS&color=e11d48&style=flat-square&labelColor=0ea5e9" alt="visitors"/>
+<img src="https://img.shields.io/github/followers/Prathip2826?label=FOLLOWERS&style=flat-square&color=e11d48&labelColor=0ea5e9&logo=github" alt="followers"/>
+<img src="https://img.shields.io/github/stars/Prathip2826?label=STARS&style=flat-square&color=e11d48&labelColor=0ea5e9&logo=github" alt="stars"/>
+<img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20INTERNSHIPS-e11d48?style=flat-square&labelColor=0ea5e9" alt="status"/>
 
 </div>
 
@@ -24,16 +24,16 @@
 </div>
 
 <img src="./assets/t-04.svg" width="100%" alt="04 Dragon Spine"/>
-<img src="./assets/spine.svg" width="100%" alt="DevOps roadmap: Git, Docker, Jenkins shipped; Linux in progress; Kubernetes, Terraform, AWS, Grafana next"/>
+<img src="./assets/spine.svg" width="100%" alt="DevOps roadmap: Linux and Git completed; Docker up next; then Jenkins, Kubernetes, Terraform, AWS, Grafana"/>
 
 <img src="./assets/t-05.svg" width="100%" alt="05 Arsenal"/>
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=linux,ubuntu,bash,git,github,docker,jenkins,kubernetes,aws&theme=dark&perline=9" alt="DevOps and cloud"/>
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,bash,git,github,docker,jenkins,kubernetes,aws&theme=light&perline=9" alt="DevOps and cloud"/>
 <br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,mysql,nextjs,react,ts,js,html,css&theme=dark&perline=9" alt="Web"/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mysql,nextjs,react,ts,js,html,css&theme=light&perline=9" alt="Web"/>
 <br/>
-<img src="https://skillicons.dev/icons?i=python,fastapi,supabase,firebase,tailwind,vercel,netlify,vscode,postman&theme=dark&perline=9" alt="AI, backend and tools"/>
+<img src="https://skillicons.dev/icons?i=python,fastapi,supabase,firebase,tailwind,vercel,netlify,vscode,postman&theme=light&perline=9" alt="AI, backend and tools"/>
 
 </div>
 
@@ -42,7 +42,7 @@
 
 <img src="https://raw.githubusercontent.com/Prathip2826/Prathip2826/output/activity-graph.svg" width="100%" alt="contribution telemetry"/>
 
-<img src="https://streak-stats.demolab.com?user=Prathip2826&background=03142E&border=0369A1&ring=7DD3FC&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=E0F2FE&currStreakLabel=7DD3FC&sideLabels=7DD3FC&dates=38BDF8&stroke=0C4A6E&border_radius=6" width="85%" alt="streak"/>
+<img src="https://streak-stats.demolab.com?user=Prathip2826&background=FFFFFF&border=7DD3FC&ring=0EA5E9&fire=E11D48&currStreakNum=0B2545&sideNums=0369A1&currStreakLabel=E11D48&sideLabels=0284C7&dates=38BDF8&stroke=BAE6FD&border_radius=6" width="85%" alt="streak"/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Prathip2826/Prathip2826/output/github-snake-dark.svg"/>
