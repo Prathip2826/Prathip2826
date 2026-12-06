@@ -1,22 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="480" height="250" viewBox="0 0 480 250" role="img" aria-label="Portfolio">
   <defs>
-    <linearGradient id="brd" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="480" y2="250">
-      <stop offset="0" stop-color="#0ea5e9"/><stop offset=".5" stop-color="#e0f2fe"/><stop offset="1" stop-color="#38bdf8"/>
-      <animateTransform attributeName="gradientTransform" type="rotate" values="0 240.0 125.0;360 240.0 125.0" dur="6s" repeatCount="indefinite"/></linearGradient>
-    <linearGradient id="sh" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#e0f2fe" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-    <linearGradient id="tg" x1="0" x2="1"><stop offset="0" stop-color="#0284c7"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
-    <clipPath id="cl"><rect x="4" y="4" width="472" height="242" rx="20"/></clipPath>
-  </defs>
+    <linearGradient id="kbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#03142e"/><stop offset=".6" stop-color="#062a52"/><stop offset="1" stop-color="#0a3d6e"/></linearGradient>
+    <linearGradient id="kbr" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="480" y2="250">
+      <stop offset="0" stop-color="#38bdf8"/><stop offset=".25" stop-color="#075985"/><stop offset=".5" stop-color="#ffffff"/><stop offset=".75" stop-color="#075985"/><stop offset="1" stop-color="#38bdf8"/>
+      <animateTransform attributeName="gradientTransform" type="rotate" values="0 240.0 125.0;360 240.0 125.0" dur="7s" repeatCount="indefinite"/></linearGradient>
+    <pattern id="khex" width="28" height="48.5" patternUnits="userSpaceOnUse"><path d="M14,0 L28,8 V24 L14,32 L0,24 V8 Z M14,32 V48.5" fill="none" stroke="#7dd3fc" stroke-width=".6"/></pattern>
+    <linearGradient id="kscan" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7dd3fc" stop-opacity="0"/><stop offset="1" stop-color="#7dd3fc" stop-opacity=".22"/></linearGradient>
+    <clipPath id="kclip"><path d="M23,3 H457 L477,23 V227 L457,247 H23 L3,227 V23 Z"/></clipPath></defs>
   <style>
-    .t { font: 800 25px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: url(#tg); } .tag { font: 800 11px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; letter-spacing: 2px; fill: #0ea5e9; }
-    .d { font: 500 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #075985; } .chip { font: 700 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #0369a1; text-anchor: middle; }
-    .shine { animation: shine 5s ease-in-out infinite; } @keyframes shine { 0% { transform: translateX(-300px) skewX(-20deg) } 60%,100% { transform: translateX(680px) skewX(-20deg) } }
-    .in { opacity: 0; animation: in .7s .2s ease-out forwards; } @keyframes in { from { opacity:0; transform: translateY(12px) } to { opacity:1; transform: none } }
-    .glb { animation: gb 3s ease-in-out infinite; } @keyframes gb { 0%,100% { transform: scaleX(1) } 50% { transform: scaleX(.3) } }
+    .ksc { animation: ks 5s linear infinite; } @keyframes ks { from { transform: translateY(-90px) } to { transform: translateY(270px) } }
+    .kcn { animation: kc 2.4s ease-in-out infinite; } @keyframes kc { 50% { opacity: .35 } }
+    .t { font: 900 25px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #fff; letter-spacing: .5px; } .tag { font: 700 11px 'JetBrains Mono', 'Cascadia Code', Consolas, 'SF Mono', 'Courier New', monospace; letter-spacing: 2.5px; fill: #7dd3fc; }
+    .d { font: 500 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #e0f2fe; } .chip { font: 700 12px 'JetBrains Mono', 'Cascadia Code', Consolas, 'SF Mono', 'Courier New', monospace; fill: #bae6fd; text-anchor: middle; }
+    .in { opacity:0; animation: in .7s .2s ease-out forwards; } @keyframes in { from { opacity:0; transform: translateY(10px) } to { opacity:1; transform:none } }
+    .glb { animation: gb 3s ease-in-out infinite; } @keyframes gb { 0%,100% { transform: scaleX(1) } 50% { transform: scaleX(.2) } }
   </style>
-  <rect x="4" y="4" width="472" height="242" rx="20" fill="#fff"/>
-  <g clip-path="url(#cl)"><circle cx="440" cy="40" r="90" fill="#f0f9ff"/><rect width="120" height="250" fill="url(#sh)" class="shine"/></g>
-  <rect x="4" y="4" width="472" height="242" rx="20" fill="none" stroke="url(#brd)" stroke-width="3"/>
-  <g class="in"><text x="28" y="46" class="tag">WEB · PERSONAL SITE</text><text x="28" y="82" class="t">Portfolio</text><text x="28" y="122" class="d">Responsive portfolio with smooth</text><text x="28" y="146" class="d">animations, skills and coding profiles.</text><g transform="translate(28 200)"><rect width="50" height="28" rx="14" fill="#f0f9ff" stroke="#bae6fd"/><text x="25.0" y="19" class="chip">HTML</text></g><g transform="translate(86 200)"><rect width="42" height="28" rx="14" fill="#f0f9ff" stroke="#bae6fd"/><text x="21.0" y="19" class="chip">CSS</text></g><g transform="translate(136 200)"><rect width="98" height="28" rx="14" fill="#f0f9ff" stroke="#bae6fd"/><text x="49.0" y="19" class="chip">JavaScript</text></g></g>
-  <g transform="translate(418 58)"><circle r="24" fill="#0ea5e9"/><g class="glb" fill="none" stroke="#fff" stroke-width="2"><ellipse rx="10" ry="23"/><path d="M-23 0 H23 M-20 -11 H20 M-20 11 H20"/></g></g>
+  <path d="M23,3 H457 L477,23 V227 L457,247 H23 L3,227 V23 Z" fill="url(#kbg)"/>
+  <g clip-path="url(#kclip)"><rect width="480" height="250" fill="url(#khex)" opacity=".07"/>
+    <rect y="0" width="480" height="80" fill="url(#kscan)" class="ksc"/></g>
+  <g class="in"><text x="28" y="48" class="tag">WEB // PERSONAL SITE</text><text x="28" y="84" class="t">Portfolio</text><text x="28" y="124" class="d">Responsive portfolio with smooth</text><text x="28" y="148" class="d">animations, skills and coding profiles.</text><g transform="translate(28 196)"><path d="M7,0 H43 L50,7 V21 L43,28 H7 L0,21 V7 Z" fill="#03142e" stroke="#0284c7"/><text x="25.0" y="19" class="chip">HTML</text></g><g transform="translate(86 196)"><path d="M7,0 H35 L42,7 V21 L35,28 H7 L0,21 V7 Z" fill="#03142e" stroke="#0284c7"/><text x="21.0" y="19" class="chip">CSS</text></g><g transform="translate(136 196)"><path d="M7,0 H91 L98,7 V21 L91,28 H7 L0,21 V7 Z" fill="#03142e" stroke="#0284c7"/><text x="49.0" y="19" class="chip">JavaScript</text></g></g>
+  <g transform="translate(414 66)"><circle r="38" fill="#38bdf8" fill-opacity=".08" stroke="#0369a1"/><g fill="none" stroke="#fff" stroke-width="2"><circle r="22"/><g class="glb"><ellipse rx="9" ry="21"/></g><path d="M-21 0 H21 M-18 -10 H18 M-18 10 H18"/></g></g>
+  <path d="M23,3 H457 L477,23 V227 L457,247 H23 L3,227 V23 Z" fill="none" stroke="url(#kbr)" stroke-width="2.2"/>
+  <path d="M8,54 V28 L28,8 H54 M426,8 H452 L472,28 V54 M472,196 V222 L452,242 H426 M54,242 H28 L8,222 V196" fill="none" stroke="#fff" stroke-width="2.4" class="kcn"/>
 </svg>

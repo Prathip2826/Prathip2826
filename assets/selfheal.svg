@@ -1,62 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="400" viewBox="0 0 1000 400" role="img" aria-label="Self-healing CI/CD pipeline: watcher detects failure, restarts container, escalates to Jenkins rollback, LLM explains root cause">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420" role="img" aria-label="Self-healing CI/CD pipeline simulation">
   <defs>
-    <linearGradient id="hd" x1="0" x2="1"><stop offset="0" stop-color="#0284c7"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
-    <filter id="gl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-    <path id="p1" d="M250 150 H400"/>
-    <path id="p2" d="M590 150 H740"/>
-    <path id="p3" d="M155 190 C155 300 300 300 400 300"/>
-    <path id="p4" d="M590 300 H740"/>
+    <linearGradient id="sbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#03142e"/><stop offset=".6" stop-color="#062a52"/><stop offset="1" stop-color="#0a3d6e"/></linearGradient>
+    <linearGradient id="sbr" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1000" y2="420">
+      <stop offset="0" stop-color="#38bdf8"/><stop offset=".25" stop-color="#075985"/><stop offset=".5" stop-color="#ffffff"/><stop offset=".75" stop-color="#075985"/><stop offset="1" stop-color="#38bdf8"/>
+      <animateTransform attributeName="gradientTransform" type="rotate" values="0 500.0 210.0;360 500.0 210.0" dur="7s" repeatCount="indefinite"/></linearGradient>
+    <pattern id="shex" width="28" height="48.5" patternUnits="userSpaceOnUse"><path d="M14,0 L28,8 V24 L14,32 L0,24 V8 Z M14,32 V48.5" fill="none" stroke="#7dd3fc" stroke-width=".6"/></pattern>
+    <linearGradient id="sscan" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7dd3fc" stop-opacity="0"/><stop offset="1" stop-color="#7dd3fc" stop-opacity=".22"/></linearGradient>
+    <clipPath id="sclip"><path d="M27,3 H973 L997,27 V393 L973,417 H27 L3,393 V27 Z"/></clipPath>
+    <filter id="gl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <path id="p1" d="M250 180 H400"/><path id="p2" d="M590 180 H740"/>
+    <path id="p3" d="M155 220 C155 330 300 330 400 330"/><path id="p4" d="M590 330 H740"/>
   </defs>
   <style>
-    .bt { font: 800 17px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #075985; }
-    .bs { font: 600 12px 'Cascadia Code', Consolas, 'SF Mono', 'Courier New', monospace; fill: #0ea5e9; }
-    .h { font: 800 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; letter-spacing: 4px; fill: #0ea5e9; }
-    .sub { font: 600 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #38bdf8; }
-    .log { font: 600 14px 'Cascadia Code', Consolas, 'SF Mono', 'Courier New', monospace; fill: #0369a1; }
-    .ln { stroke: #bae6fd; stroke-width: 3; fill: none; stroke-dasharray: 6 6; animation: d 1s linear infinite; }
-    @keyframes d { to { stroke-dashoffset: -24 } }
-    .tag { font: 900 11px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; letter-spacing: 2px; fill: #fff; }
+    .ssc { animation: ss 5s linear infinite; } @keyframes ss { from { transform: translateY(-90px) } to { transform: translateY(440px) } }
+    .scn { animation: sc 2.4s ease-in-out infinite; } @keyframes sc { 50% { opacity: .35 } }
+    .bt { font: 800 17px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #fff; } .bs { font: 600 12px 'JetBrains Mono', 'Cascadia Code', Consolas, 'SF Mono', 'Courier New', monospace; fill: #7dd3fc; }
+    .h { font: 800 13px 'JetBrains Mono', 'Cascadia Code', Consolas, 'SF Mono', 'Courier New', monospace; letter-spacing: 4px; fill: #7dd3fc; } .sub { font: 600 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #bae6fd; }
+    .log { font: 600 14px 'JetBrains Mono', 'Cascadia Code', Consolas, 'SF Mono', 'Courier New', monospace; fill: #e0f2fe; }
+    .ln { stroke: #0369a1; stroke-width: 3; fill: none; stroke-dasharray: 6 6; animation: d 1s linear infinite; } @keyframes d { to { stroke-dashoffset: -24 } }
+    .tag { font: 900 11px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; letter-spacing: 2px; fill: #03142e; }
   </style>
-  <rect x="2" y="2" width="996" height="396" rx="22" fill="#fff" stroke="#e0f2fe" stroke-width="3"/>
-  <text x="34" y="44" class="h">FEATURED · SELF-HEALING CI/CD PIPELINE</text>
-  <text x="34" y="66" class="sub">Docker · Jenkins · Node.js · MySQL · LLM root-cause analysis — live simulation</text>
-
-  <use href="#p1" class="ln"/><use href="#p2" class="ln"/><use href="#p3" class="ln"/><use href="#p4" class="ln"/>
-  <path d="M835 190 V260" class="ln"/>
-
-  <g class=""><rect x="60" y="110" width="190" height="80" rx="16" fill="#fff" stroke="#7dd3fc" stroke-width="2.5"/><text x="155.0" y="147.0" text-anchor="middle" class="bt">Watcher</text><text x="155.0" y="167.0" text-anchor="middle" class="bs">polls every 3s</text></g>
-  <g>
-    <animateTransform attributeName="transform" type="translate" values="0 0;0 0;-4 0;4 0;-4 0;4 0;0 0;0 0;-4 0;4 0;0 0;0 0"
-      keyTimes="0;.25;.27;.29;.31;.33;.35;.6;.62;.64;.66;1" dur="12.0s" repeatCount="indefinite"/>
-    <g class=""><rect x="400" y="110" width="190" height="80" rx="16" fill="#fff" stroke="#7dd3fc" stroke-width="2.5"/><text x="495.0" y="147.0" text-anchor="middle" class="bt">App Tier</text><text x="495.0" y="167.0" text-anchor="middle" class="bs">node · express :3000</text></g>
-    <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.250;0.260;0.340;0.350;1" dur="12.0s" repeatCount="indefinite"/><rect x="400" y="110" width="190" height="80" rx="16" fill="#0c4a6e" fill-opacity=".88"/>
-      <text x="495" y="157" text-anchor="middle" style="font:900 20px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;letter-spacing:4px" fill="#fff">✕ DOWN</text></g>
-    <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.600;0.610;0.807;0.817;1" dur="12.0s" repeatCount="indefinite"/><rect x="400" y="110" width="190" height="80" rx="16" fill="#0c4a6e" fill-opacity=".88"/>
-      <text x="495" y="157" text-anchor="middle" style="font:900 18px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;letter-spacing:3px" fill="#fff">✕ FAILING x3</text></g>
+  <path d="M27,3 H973 L997,27 V393 L973,417 H27 L3,393 V27 Z" fill="url(#sbg)"/>
+  <g clip-path="url(#sclip)"><rect width="1000" height="420" fill="url(#shex)" opacity=".07"/>
+    <rect y="0" width="1000" height="80" fill="url(#sscan)" class="ssc"/></g>
+  <text x="40" y="52" class="h">FLAGSHIP // SELF-HEALING CI/CD PIPELINE</text>
+  <text x="40" y="74" class="sub">Docker · Jenkins · Node.js · MySQL · LLM root-cause analysis — live simulation</text>
+  <use href="#p1" class="ln"/><use href="#p2" class="ln"/><use href="#p3" class="ln"/><use href="#p4" class="ln"/><path d="M835 220 V300" class="ln"/>
+  <path d="M72,140 H238 L250,152 V208 L238,220 H72 L60,208 V152 Z" fill="#03142e" fill-opacity=".85" stroke="#38bdf8" stroke-width="2"/><text x="155.0" y="177.0" text-anchor="middle" class="bt">Watcher</text><text x="155.0" y="197.0" text-anchor="middle" class="bs">polls every 3s</text>
+  <g><animateTransform attributeName="transform" type="translate" values="0 0;0 0;-4 0;4 0;-4 0;4 0;0 0;0 0;-4 0;4 0;0 0;0 0" keyTimes="0;.25;.27;.29;.31;.33;.35;.6;.62;.64;.66;1" dur="12.0s" repeatCount="indefinite"/>
+    <path d="M412,140 H578 L590,152 V208 L578,220 H412 L400,208 V152 Z" fill="#03142e" fill-opacity=".85" stroke="#38bdf8" stroke-width="2"/><text x="495.0" y="177.0" text-anchor="middle" class="bt">App Tier</text><text x="495.0" y="197.0" text-anchor="middle" class="bs">node · express :3000</text>
+    <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.250;0.260;0.340;0.350;1" dur="12.0s" repeatCount="indefinite"/><path d="M412,140 H578 L590,152 V208 L578,220 H412 L400,208 V152 Z" fill="#f0f9ff"/><text x="495" y="187" text-anchor="middle" style="font:900 20px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;letter-spacing:4px" fill="#03142e">✕ DOWN</text></g>
+    <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.600;0.610;0.807;0.817;1" dur="12.0s" repeatCount="indefinite"/><path d="M412,140 H578 L590,152 V208 L578,220 H412 L400,208 V152 Z" fill="#f0f9ff"/><text x="495" y="187" text-anchor="middle" style="font:900 17px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;letter-spacing:3px" fill="#03142e">✕ FAILING x3</text></g>
   </g>
-  <g class=""><rect x="740" y="110" width="190" height="80" rx="16" fill="#fff" stroke="#7dd3fc" stroke-width="2.5"/><text x="835.0" y="147.0" text-anchor="middle" class="bt">MySQL 8</text><text x="835.0" y="167.0" text-anchor="middle" class="bs">data tier</text></g>
-  <g class=""><rect x="400" y="270" width="190" height="60" rx="16" fill="#fff" stroke="#7dd3fc" stroke-width="2.5"/><text x="495.0" y="297.0" text-anchor="middle" class="bt">Jenkins</text><text x="495.0" y="317.0" text-anchor="middle" class="bs">rollback pipeline</text></g>
-  <g class=""><rect x="740" y="270" width="190" height="60" rx="16" fill="#fff" stroke="#7dd3fc" stroke-width="2.5"/><text x="835.0" y="297.0" text-anchor="middle" class="bt">LLM</text><text x="835.0" y="317.0" text-anchor="middle" class="bs">explains root cause</text></g>
-
-  <!-- status pill on app -->
-  <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.000;0.010;0.240;0.250;1" dur="12.0s" repeatCount="indefinite"/><rect x="545" y="98" width="60" height="22" rx="11" fill="url(#hd)"/><text x="575" y="113" text-anchor="middle" class="tag">UP</text></g>
-  <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.350;0.360;0.590;0.600;1" dur="12.0s" repeatCount="indefinite"/><rect x="520" y="98" width="100" height="22" rx="11" fill="url(#hd)"/><text x="570" y="113" text-anchor="middle" class="tag">HEALED</text></g>
-  <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.817;0.827;0.990;1.000;1" dur="12.0s" repeatCount="indefinite"/><rect x="520" y="98" width="100" height="22" rx="11" fill="url(#hd)"/><text x="570" y="113" text-anchor="middle" class="tag">ROLLED BACK</text></g>
-
-  <!-- health pings -->
-  <circle r="6" fill="#0ea5e9" filter="url(#gl)"><animateMotion dur="1s" repeatCount="indefinite"><mpath href="#p1"/></animateMotion></circle>
-  <circle r="5" fill="#7dd3fc"><animateMotion dur="1.4s" repeatCount="indefinite"><mpath href="#p2"/></animateMotion></circle>
-  <!-- restart bolt -->
-  <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.317;0.327;0.373;0.383;1" dur="12.0s" repeatCount="indefinite"/><path d="M250 150 H400" stroke="#0ea5e9" stroke-width="6" filter="url(#gl)"/>
-    <text x="325" y="138" text-anchor="middle" class="bs" style="font-weight:800">docker restart</text></g>
-  <!-- escalation -->
-  <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.683;0.693;0.807;0.817;1" dur="12.0s" repeatCount="indefinite"/><use href="#p3" stroke="#0ea5e9" stroke-width="6" fill="none" filter="url(#gl)"/>
-    <circle r="8" fill="#fff" stroke="#0284c7" stroke-width="3"><animateMotion dur="1.2s" repeatCount="indefinite"><mpath href="#p3"/></animateMotion></circle>
-    <rect x="400" y="270" width="190" height="60" rx="16" fill="none" stroke="#0ea5e9" stroke-width="4" filter="url(#gl)"/>
-    <text x="250" y="292" text-anchor="middle" class="bs" style="font-weight:800">escalate</text></g>
-  <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.817;0.827;0.990;1.000;1" dur="12.0s" repeatCount="indefinite"/><use href="#p4" stroke="#0ea5e9" stroke-width="6" fill="none" filter="url(#gl)"/>
-    <rect x="740" y="270" width="190" height="60" rx="16" fill="none" stroke="#0ea5e9" stroke-width="4" filter="url(#gl)"/></g>
-
-  <rect x="30" y="348" width="940" height="36" rx="10" fill="#f0f9ff" stroke="#e0f2fe"/>
-  <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.000;0.010;0.240;0.250;1" dur="12.0s" repeatCount="indefinite"/><text x="44" y="372" class="log">[watcher] GET /health → 200 OK  ·  all systems healthy</text></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.250;0.260;0.307;0.317;1" dur="12.0s" repeatCount="indefinite"/><text x="44" y="372" class="log">[watcher] GET /health → timeout  ·  app container DOWN</text></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.317;0.327;0.457;0.467;1" dur="12.0s" repeatCount="indefinite"/><text x="44" y="372" class="log">[watcher] auto-remediation → docker restart app  ·  recovered in 2s</text></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.467;0.477;0.590;0.600;1" dur="12.0s" repeatCount="indefinite"/><text x="44" y="372" class="log">[watcher] GET /health → 200 OK  ·  uptime restored</text></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.600;0.610;0.673;0.683;1" dur="12.0s" repeatCount="indefinite"/><text x="44" y="372" class="log">[watcher] repeated failures detected → escalating</text></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.683;0.693;0.807;0.817;1" dur="12.0s" repeatCount="indefinite"/><text x="44" y="372" class="log">[jenkins] rollback pipeline triggered → deploying last stable build</text></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.817;0.827;0.990;1.000;1" dur="12.0s" repeatCount="indefinite"/><text x="44" y="372" class="log">[llm] root cause explained  ·  pipeline healthy again</text></g>
+  <path d="M752,140 H918 L930,152 V208 L918,220 H752 L740,208 V152 Z" fill="#03142e" fill-opacity=".85" stroke="#38bdf8" stroke-width="2"/><text x="835.0" y="177.0" text-anchor="middle" class="bt">MySQL 8</text><text x="835.0" y="197.0" text-anchor="middle" class="bs">data tier</text>
+  <path d="M412,300 H578 L590,312 V348 L578,360 H412 L400,348 V312 Z" fill="#03142e" fill-opacity=".85" stroke="#38bdf8" stroke-width="2"/><text x="495.0" y="327.0" text-anchor="middle" class="bt">Jenkins</text><text x="495.0" y="347.0" text-anchor="middle" class="bs">rollback pipeline</text>
+  <path d="M752,300 H918 L930,312 V348 L918,360 H752 L740,348 V312 Z" fill="#03142e" fill-opacity=".85" stroke="#38bdf8" stroke-width="2"/><text x="835.0" y="327.0" text-anchor="middle" class="bt">LLM</text><text x="835.0" y="347.0" text-anchor="middle" class="bs">explains root cause</text>
+  <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.000;0.010;0.240;0.250;1" dur="12.0s" repeatCount="indefinite"/><path d="M551,128 H599 L605,134 V144 L599,150 H551 L545,144 V134 Z" fill="#7dd3fc"/><text x="575" y="143" text-anchor="middle" class="tag">UP</text></g>
+  <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.350;0.360;0.590;0.600;1" dur="12.0s" repeatCount="indefinite"/><path d="M526,128 H614 L620,134 V144 L614,150 H526 L520,144 V134 Z" fill="#7dd3fc"/><text x="570" y="143" text-anchor="middle" class="tag">HEALED</text></g>
+  <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.817;0.827;0.990;1.000;1" dur="12.0s" repeatCount="indefinite"/><path d="M518,128 H622 L628,134 V144 L622,150 H518 L512,144 V134 Z" fill="#7dd3fc"/><text x="570" y="143" text-anchor="middle" class="tag">ROLLED BACK</text></g>
+  <circle r="6" fill="#7dd3fc" filter="url(#gl)"><animateMotion dur="1s" repeatCount="indefinite"><mpath href="#p1"/></animateMotion></circle>
+  <circle r="5" fill="#fff"><animateMotion dur="1.4s" repeatCount="indefinite"><mpath href="#p2"/></animateMotion></circle>
+  <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.317;0.327;0.373;0.383;1" dur="12.0s" repeatCount="indefinite"/><path d="M250 180 H400" stroke="#fff" stroke-width="5" filter="url(#gl)"/><text x="325" y="168" text-anchor="middle" class="bs" style="font-weight:800;fill:#fff">docker restart</text></g>
+  <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.683;0.693;0.807;0.817;1" dur="12.0s" repeatCount="indefinite"/><use href="#p3" stroke="#fff" stroke-width="5" fill="none" filter="url(#gl)"/>
+    <circle r="8" fill="#fff"><animateMotion dur="1.2s" repeatCount="indefinite"><mpath href="#p3"/></animateMotion></circle>
+    <path d="M412,300 H578 L590,312 V348 L578,360 H412 L400,348 V312 Z" fill="none" stroke="#fff" stroke-width="3" filter="url(#gl)"/><text x="250" y="322" text-anchor="middle" class="bs" style="font-weight:800;fill:#fff">escalate</text></g>
+  <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.817;0.827;0.990;1.000;1" dur="12.0s" repeatCount="indefinite"/><use href="#p4" stroke="#fff" stroke-width="5" fill="none" filter="url(#gl)"/><path d="M752,300 H918 L930,312 V348 L918,360 H752 L740,348 V312 Z" fill="none" stroke="#fff" stroke-width="3" filter="url(#gl)"/></g>
+  <path d="M44,362 H956 L964,370 V390 L956,398 H44 L36,390 V370 Z" fill="#03142e" stroke="#075985"/>
+  <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.000;0.010;0.240;0.250;1" dur="12.0s" repeatCount="indefinite"/><text x="54" y="386" class="log">[watcher] GET /health → 200 OK · all systems nominal</text></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.250;0.260;0.307;0.317;1" dur="12.0s" repeatCount="indefinite"/><text x="54" y="386" class="log">[watcher] GET /health → timeout · app container DOWN</text></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.317;0.327;0.457;0.467;1" dur="12.0s" repeatCount="indefinite"/><text x="54" y="386" class="log">[watcher] auto-remediate → docker restart app · healed in 2s</text></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.467;0.477;0.590;0.600;1" dur="12.0s" repeatCount="indefinite"/><text x="54" y="386" class="log">[watcher] GET /health → 200 OK · uptime restored</text></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.600;0.610;0.673;0.683;1" dur="12.0s" repeatCount="indefinite"/><text x="54" y="386" class="log">[watcher] 3 failures in 60s → escalating</text></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.683;0.693;0.807;0.817;1" dur="12.0s" repeatCount="indefinite"/><text x="54" y="386" class="log">[jenkins] rollback → deploying last stable build</text></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.817;0.827;0.990;1.000;1" dur="12.0s" repeatCount="indefinite"/><text x="54" y="386" class="log">[llm] root cause explained · pipeline green again</text></g>
+  <path d="M27,3 H973 L997,27 V393 L973,417 H27 L3,393 V27 Z" fill="none" stroke="url(#sbr)" stroke-width="2.2"/>
+  <path d="M8,58 V32 L32,8 H58 M942,8 H968 L992,32 V58 M992,362 V388 L968,412 H942 M58,412 H32 L8,388 V362" fill="none" stroke="#fff" stroke-width="2.4" class="scn"/>
 </svg>

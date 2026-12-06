@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440" role="img" aria-label="Operator profile: Prathip M, aspiring DevOps engineer">
+  <defs>
+    <linearGradient id="abg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#03142e"/><stop offset=".6" stop-color="#062a52"/><stop offset="1" stop-color="#0a3d6e"/></linearGradient>
+    <linearGradient id="abr" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1000" y2="440">
+      <stop offset="0" stop-color="#38bdf8"/><stop offset=".25" stop-color="#075985"/><stop offset=".5" stop-color="#ffffff"/><stop offset=".75" stop-color="#075985"/><stop offset="1" stop-color="#38bdf8"/>
+      <animateTransform attributeName="gradientTransform" type="rotate" values="0 500.0 220.0;360 500.0 220.0" dur="7s" repeatCount="indefinite"/></linearGradient>
+    <pattern id="ahex" width="28" height="48.5" patternUnits="userSpaceOnUse"><path d="M14,0 L28,8 V24 L14,32 L0,24 V8 Z M14,32 V48.5" fill="none" stroke="#7dd3fc" stroke-width=".6"/></pattern>
+    <linearGradient id="ascan" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7dd3fc" stop-opacity="0"/><stop offset="1" stop-color="#7dd3fc" stop-opacity=".22"/></linearGradient>
+    <clipPath id="aclip"><path d="M27,3 H973 L997,27 V413 L973,437 H27 L3,413 V27 Z"/></clipPath>
+    <linearGradient id="mg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#7dd3fc"/></linearGradient>
+  </defs>
+  <style>
+    .asc { animation: as 5s linear infinite; } @keyframes as { from { transform: translateY(-90px) } to { transform: translateY(460px) } }
+    .acn { animation: ac 2.4s ease-in-out infinite; } @keyframes ac { 50% { opacity: .35 } }
+    .p { font: 800 17px 'JetBrains Mono', 'Cascadia Code', Consolas, 'SF Mono', 'Courier New', monospace; fill: #7dd3fc; } .cmd { font: 700 16px 'JetBrains Mono', 'Cascadia Code', Consolas, 'SF Mono', 'Courier New', monospace; fill: #fff; }
+    .k { font: 600 15px 'JetBrains Mono', 'Cascadia Code', Consolas, 'SF Mono', 'Courier New', monospace; fill: #7dd3fc; } .v { font: 500 15px 'JetBrains Mono', 'Cascadia Code', Consolas, 'SF Mono', 'Courier New', monospace; fill: #e0f2fe; }
+    .ok { fill: #7dd3fc; } .goal { font: 800 16px 'JetBrains Mono', 'Cascadia Code', Consolas, 'SF Mono', 'Courier New', monospace; fill: #7dd3fc; }
+    .lb { font: 700 11px 'JetBrains Mono', 'Cascadia Code', Consolas, 'SF Mono', 'Courier New', monospace; fill: #7dd3fc; letter-spacing: 2.5px; } .lv { font: 800 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #fff; letter-spacing: 1px; }
+    .r1 { transform-box: fill-box; transform-origin: center; animation: sp 14s linear infinite; } .r2 { transform-box: fill-box; transform-origin: center; animation: sp 9s linear infinite reverse; }
+    @keyframes sp { to { transform: rotate(360deg) } }
+    .lvl rect { opacity: .2; animation: lv 3s ease-in-out infinite; } @keyframes lv { 30%,70% { opacity: 1 } }
+    .mono { font: 900 46px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; letter-spacing: 2px; }
+    .cur { animation: bk 1s steps(1) infinite; } @keyframes bk { 50% { opacity: 0 } }
+  </style>
+  <path d="M27,3 H973 L997,27 V413 L973,437 H27 L3,413 V27 Z" fill="url(#abg)"/>
+  <g clip-path="url(#aclip)"><rect width="1000" height="440" fill="url(#ahex)" opacity=".07"/>
+    <rect y="0" width="1000" height="80" fill="url(#ascan)" class="asc"/></g>
+  <line x1="320" y1="40" x2="320" y2="400" stroke="#0369a1" stroke-width="1.5" stroke-dasharray="3 6"/>
+  <g transform="translate(165 150)">
+    <polygon points="79.7,46.0 0.0,92.0 -79.7,46.0 -79.7,-46.0 -0.0,-92.0 79.7,-46.0" fill="none" stroke="#0369a1" stroke-width="1.5"/>
+    <polygon points="69.3,40.0 0.0,80.0 -69.3,40.0 -69.3,-40.0 -0.0,-80.0 69.3,-40.0" fill="none" stroke="#7dd3fc" stroke-width="2" stroke-dasharray="30 12" class="r1"/>
+    <polygon points="66.0,0.0 33.0,57.2 -33.0,57.2 -66.0,0.0 -33.0,-57.2 33.0,-57.2" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="4 8" class="r2"/>
+    <polygon points="48.5,28.0 0.0,56.0 -48.5,28.0 -48.5,-28.0 -0.0,-56.0 48.5,-28.0" fill="#03142e" stroke="#38bdf8" stroke-width="2"/>
+    <text y="16" text-anchor="middle" class="mono" fill="url(#mg)">PM</text>
+  </g>
+  <text x="165" y="282" text-anchor="middle" class="lb">OPERATOR</text>
+  <text x="165" y="304" text-anchor="middle" class="lv">PRATHIP M</text>
+  <text x="70" y="342" class="lb">CLASS</text><text x="260" y="342" text-anchor="end" class="lv" style="font-size:13px">DEVOPS</text>
+  <text x="70" y="370" class="lb">XP</text>
+  <g class="lvl" fill="#7dd3fc"><rect x="120" y="360" width="11" height="12" style="animation-delay:0.00s"/><rect x="135" y="360" width="11" height="12" style="animation-delay:0.15s"/><rect x="150" y="360" width="11" height="12" style="animation-delay:0.30s"/><rect x="165" y="360" width="11" height="12" style="animation-delay:0.45s"/><rect x="180" y="360" width="11" height="12" style="animation-delay:0.60s"/><rect x="195" y="360" width="11" height="12" style="animation-delay:0.75s"/><rect x="210" y="360" width="11" height="12" style="animation-delay:0.90s"/><rect x="225" y="360" width="11" height="12" style="animation-delay:1.05s"/><rect x="240" y="360" width="11" height="12" style="animation-delay:1.20s"/><rect x="255" y="360" width="11" height="12" style="animation-delay:1.35s"/></g>
+  <text x="70" y="398" class="lb">GUILD</text><text x="260" y="398" text-anchor="end" class="lv" style="font-size:13px">AI &amp; DS · MEC</text>
+  <clipPath id="c0"><rect x="386" y="56" height="26" width="0"><animate attributeName="width" values="0;0;337;337;0" keyTimes="0;0.0227;0.1016;.97;1" dur="22.0s" repeatCount="indefinite"/></rect></clipPath>
+    <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.0227;0.0237;.97;1" dur="22.0s" repeatCount="indefinite"/><text x="360" y="74" class="p">❯</text></g>
+    <text x="386" y="74" class="cmd" clip-path="url(#c0)">kubectl describe engineer prathip</text><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.1152;0.1352;.97;1" dur="22.0s" repeatCount="indefinite"/><text x="386" y="103" class="k">Name:</text><text x="490" y="103" class="v">Prathip M</text></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.1334;0.1534;.97;1" dur="22.0s" repeatCount="indefinite"/><text x="386" y="132" class="k">Role:</text><text x="490" y="132" class="v">Aspiring DevOps Engineer</text></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.1516;0.1716;.97;1" dur="22.0s" repeatCount="indefinite"/><text x="386" y="161" class="k">Degree:</text><text x="490" y="161" class="v">B.Tech AI &amp; Data Science</text></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.1698;0.1898;.97;1" dur="22.0s" repeatCount="indefinite"/><text x="386" y="190" class="k">College:</text><text x="490" y="190" class="v">Muthayammal Engineering College</text></g><clipPath id="c5"><rect x="386" y="207" height="26" width="0"><animate attributeName="width" values="0;0;308;308;0" keyTimes="0;0.1880;0.2607;.97;1" dur="22.0s" repeatCount="indefinite"/></rect></clipPath>
+    <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.1880;0.1890;.97;1" dur="22.0s" repeatCount="indefinite"/><text x="360" y="225" class="p">❯</text></g>
+    <text x="386" y="225" class="cmd" clip-path="url(#c5)">kubectl get achievements --all</text><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2743;0.2943;.97;1" dur="22.0s" repeatCount="indefinite"/><text x="386" y="254" class="v"><tspan class="ok">◆ </tspan>Self-healing CI/CD — Docker + Jenkins + LLM</text></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2925;0.3125;.97;1" dur="22.0s" repeatCount="indefinite"/><text x="386" y="283" class="v"><tspan class="ok">◆ </tspan>Molecular GPT — AI chemistry platform</text></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.3107;0.3307;.97;1" dur="22.0s" repeatCount="indefinite"/><text x="386" y="312" class="v"><tspan class="ok">◆ </tspan>EduSense AI — MEGAVERSE 2026 build</text></g><clipPath id="c9"><rect x="386" y="329" height="26" width="0"><animate attributeName="width" values="0;0;308;308;0" keyTimes="0;0.3289;0.4016;.97;1" dur="22.0s" repeatCount="indefinite"/></rect></clipPath>
+    <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.3289;0.3299;.97;1" dur="22.0s" repeatCount="indefinite"/><text x="360" y="347" class="p">❯</text></g>
+    <text x="386" y="347" class="cmd" clip-path="url(#c9)">kubectl rollout status prathip</text><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.4152;0.4352;.97;1" dur="22.0s" repeatCount="indefinite"/><text x="386" y="376" class="goal">DevOps Engineer v1.0 — rolling out ...</text></g>
+  <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.4334;0.4384;.97;1" dur="22.0s" repeatCount="indefinite"/>
+    <text x="360" y="411" class="p">❯</text><rect x="386" y="395" width="10" height="19" fill="#7dd3fc" class="cur"/></g>
+  <path d="M27,3 H973 L997,27 V413 L973,437 H27 L3,413 V27 Z" fill="none" stroke="url(#abr)" stroke-width="2.2"/>
+  <path d="M8,58 V32 L32,8 H58 M942,8 H968 L992,32 V58 M992,382 V408 L968,432 H942 M58,432 H32 L8,408 V382" fill="none" stroke="#fff" stroke-width="2.4" class="acn"/>
+</svg>
