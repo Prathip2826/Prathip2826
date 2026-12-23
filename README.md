@@ -16,12 +16,14 @@
 <a href="https://github.com/Prathip2826/two-tier-webapp"><img src="./assets/selfheal.svg" width="100%" alt="Self-healing CI/CD pipeline — live simulation"/></a>
 
 <img src="./assets/t-03.svg" width="100%" alt="03 Missions"/>
+<!--PINNED:START-->
 <div align="center">
 <a href="https://github.com/Prathip2826/two-tier-webapp"><img src="./assets/card-selfheal.svg" width="49%" alt="Self-Healing CI/CD"/></a>
 <a href="https://molecular-gpt.vercel.app"><img src="./assets/card-molecular.svg" width="49%" alt="Molecular GPT"/></a>
 <a href="https://edusense-ai.netlify.app"><img src="./assets/card-edusense.svg" width="49%" alt="EduSense AI"/></a>
 <a href="https://prathip2826.github.io/prathip-portfolio/"><img src="./assets/card-portfolio.svg" width="49%" alt="Portfolio"/></a>
 </div>
+<!--PINNED:END-->
 
 <img src="./assets/t-04.svg" width="100%" alt="04 Dragon Spine"/>
 <img src="./assets/spine.svg" width="100%" alt="DevOps roadmap: Linux and Git completed; Docker up next; then Jenkins, Kubernetes, Terraform, AWS, Grafana"/>

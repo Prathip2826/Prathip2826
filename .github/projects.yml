@@ -1,0 +1,37 @@
+# Optional overrides for the auto-generated "Missions" cards.
+# Cards are built automatically from your PINNED repos (change pins on GitHub -> profile updates).
+# Add a repo here (by its exact repo name) only if you want custom text.
+# Fields (all optional): title, tag, description, chips (list), link, icon
+# icon: devops | science | education | web | ai | code   (auto-picked if left out)
+
+projects:
+  two-tier-webapp:
+    title: Self-Healing CI/CD
+    tag: DEVOPS // AUTO-REMEDIATION
+    description: Watcher restarts failed containers in seconds, escalates to Jenkins rollback.
+    chips: [Docker, Jenkins, Node.js]
+    icon: devops
+
+  molecular-gpt:
+    title: Molecular GPT
+    tag: AI // CHEMISTRY PLATFORM
+    description: 3D molecules, AI chat, experiments and drug discovery in one platform.
+    chips: [Next.js, FastAPI, Supabase]
+    link: https://molecular-gpt.vercel.app
+    icon: science
+
+  Edusense_Ai:
+    title: EduSense AI
+    tag: AI // EDTECH · MEGAVERSE 2026
+    description: Finds exactly what you don't know and builds a roadmap to fix it.
+    chips: [React, Groq LLM, Firebase]
+    link: https://edusense-ai.netlify.app
+    icon: education
+
+  prathip-portfolio:
+    title: Portfolio
+    tag: WEB // PERSONAL SITE
+    description: Responsive portfolio with smooth animations, skills and coding profiles.
+    chips: [HTML, CSS, JavaScript]
+    link: https://prathip2826.github.io/prathip-portfolio/
+    icon: web
