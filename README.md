@@ -18,12 +18,12 @@
 <img src="./assets/t-03.svg" width="100%" alt="03 Missions"/>
 <!--PINNED:START-->
 <div align="center">
-<a href="https://github.com/Prathip2826/devops-learning-journey"><img src="https://raw.githubusercontent.com/Prathip2826/Prathip2826/output/pinned-1.svg?v=a55b432c" width="49%" alt="Devops Learning Journey"/></a>
-<a href="https://prathip2826.github.io/prathip-portfolio/"><img src="https://raw.githubusercontent.com/Prathip2826/Prathip2826/output/pinned-2.svg?v=a55b432c" width="49%" alt="Portfolio"/></a>
-<a href="https://github.com/Prathip2826/three-tier-app-docker"><img src="https://raw.githubusercontent.com/Prathip2826/Prathip2826/output/pinned-3.svg?v=a55b432c" width="49%" alt="Three Tier App Docker"/></a>
-<a href="https://github.com/Prathip2826/two-tier-webapp"><img src="https://raw.githubusercontent.com/Prathip2826/Prathip2826/output/pinned-4.svg?v=a55b432c" width="49%" alt="Self-Healing CI/CD"/></a>
-<a href="https://molecular-gpt.vercel.app"><img src="https://raw.githubusercontent.com/Prathip2826/Prathip2826/output/pinned-5.svg?v=a55b432c" width="49%" alt="Molecular GPT"/></a>
-<a href="https://github.com/Prathip2826/Prathip2826"><img src="https://raw.githubusercontent.com/Prathip2826/Prathip2826/output/pinned-6.svg?v=a55b432c" width="49%" alt="Prathip2826"/></a>
+<a href="https://github.com/Prathip2826/devops-learning-journey"><img src="https://raw.githubusercontent.com/Prathip2826/Prathip2826/output/pinned-1.svg?v=de8db8ea" width="49%" alt="DevOps Learning Journey"/></a>
+<a href="https://prathip2826.github.io/prathip-portfolio/"><img src="https://raw.githubusercontent.com/Prathip2826/Prathip2826/output/pinned-2.svg?v=de8db8ea" width="49%" alt="Portfolio"/></a>
+<a href="https://github.com/Prathip2826/three-tier-app-docker"><img src="https://raw.githubusercontent.com/Prathip2826/Prathip2826/output/pinned-3.svg?v=de8db8ea" width="49%" alt="Three Tier App Docker"/></a>
+<a href="https://github.com/Prathip2826/two-tier-webapp"><img src="https://raw.githubusercontent.com/Prathip2826/Prathip2826/output/pinned-4.svg?v=de8db8ea" width="49%" alt="Self-Healing CI/CD"/></a>
+<a href="https://molecular-gpt.vercel.app"><img src="https://raw.githubusercontent.com/Prathip2826/Prathip2826/output/pinned-5.svg?v=de8db8ea" width="49%" alt="Molecular GPT"/></a>
+<a href="https://github.com/Prathip2826/Prathip2826"><img src="https://raw.githubusercontent.com/Prathip2826/Prathip2826/output/pinned-6.svg?v=de8db8ea" width="49%" alt="Profile Engine"/></a>
 </div>
 <!--PINNED:END-->
 
