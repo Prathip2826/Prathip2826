@@ -35,3 +35,17 @@ projects:
     chips: [HTML, CSS, JavaScript]
     link: https://prathip2826.github.io/prathip-portfolio/
     icon: web
+
+  devops-learning-journey:
+    title: DevOps Learning Journey
+    tag: DEVOPS // LEARNING IN PUBLIC
+    description: Linux, Git and Docker modules with working code, real numbers and screenshots.
+    chips: [Linux, Docker, CI/CD]
+    icon: devops
+
+  Prathip2826:
+    title: Profile Engine
+    tag: GITHUB ACTIONS // AUTOMATION
+    description: This profile itself — animated SVGs, auto-synced pins, graph and snake.
+    chips: [Actions, Python, SVG]
+    icon: code

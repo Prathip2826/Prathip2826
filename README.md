@@ -28,7 +28,7 @@
 <!--PINNED:END-->
 
 <img src="./assets/t-04.svg" width="100%" alt="04 Dragon Spine"/>
-<img src="./assets/spine.svg" width="100%" alt="DevOps roadmap: Linux and Git completed; Docker up next; then Jenkins, Kubernetes, Terraform, AWS, Grafana"/>
+<img src="./assets/spine.svg" width="100%" alt="DevOps roadmap: Linux, Git and Docker completed; CI/CD in progress; then AWS, Terraform, Kubernetes, Grafana"/>
 
 <img src="./assets/t-05.svg" width="100%" alt="05 Arsenal"/>
 <div align="center">
